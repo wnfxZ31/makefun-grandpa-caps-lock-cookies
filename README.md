@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-quiet-sparrow-22-9206-grandpa-s-funniest-one-liner-bf7529db/wnfxZ31/makefun-grandpa-caps-lock-cookies/rank.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-grandpa-s-funniest-one-liner-bf7529db/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-sparrow-22-9206-grandpa-s-funniest-one-liner-bf7529db)
 [![reward](https://make.fun/badge/u-quiet-sparrow-22-9206-grandpa-s-funniest-one-liner-bf7529db/wnfxZ31/makefun-grandpa-caps-lock-cookies/reward.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-grandpa-s-funniest-one-liner-bf7529db?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-sparrow-22-9206-grandpa-s-funniest-one-liner-bf7529db)
 
-A tiny Python program that writes one grandpa text to /output/entry.txt: he found caps lock and is keeping it, grandma hid the good cookies in the oatmeal tin again, tell no one, signed twice by grandpa himself.
+Grandpa has discovered caps lock, announced the discovery in capitals, leaked the oatmeal-tin cookie stash, demanded secrecy, and signed a text that already carried his number. This program writes that one message to /output/entry.txt, exactly as he would send it: loud, specific, and signed twice.
 
 ## Run it
 
