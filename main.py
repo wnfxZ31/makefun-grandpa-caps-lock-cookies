@@ -25,7 +25,11 @@ LIMIT = 200
 
 
 def main() -> None:
+    # One breath, one text: caps lock announced, cookie secret leaked,
+    # secrecy demanded, signed by the man who already said who he is.
     assert 1 <= len(LINE) <= LIMIT, f"line is {len(LINE)} chars"
+    assert LINE == LINE.upper(), "grandpa does not do lowercase"
+    assert LINE.count("GRANDPA") == 2, "signed twice, as is tradition"
     os.makedirs("/output", exist_ok=True)
     target = "/output/entry.txt"
     with open(target, "w", encoding="utf-8") as handle:
